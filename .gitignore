@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+*.log
+*.bak
+*.backup-*
+*.pre-*-backup
+*.pre-fix.bak
+
