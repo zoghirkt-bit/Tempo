@@ -15,6 +15,7 @@ Tempo turns the workday into a live, at-a-glance dashboard. It shows the current
 - Friday is treated as a day off.
 - A deterministic daily phrase, so the phrase stays consistent throughout the day.
 - Dark interface with green accents.
+- GitHub Actions automatically builds the Windows executable for each published release.
 - Registers itself to launch at Windows sign-in for the current Windows user.
 - Standalone Windows executable; Python does not need to be installed to run the packaged build.
 
@@ -64,7 +65,8 @@ This makes Tempo start when the current Windows user signs in. It does not requi
 - `Tempo.py` — application source code.
 - `Tempo.spec` — PyInstaller build configuration.
 - `Tempo.ico` and `Tempo.png` — application icon assets.
-- `dist/Tempo.exe` — current packaged Windows build (also attached to the latest Release).
+- `.github/workflows/build.yml` — automated Windows release build and asset upload.
+- `dist/Tempo.exe` — local build output; the published executable is attached to the latest Release.
 
 ## Credits
 
